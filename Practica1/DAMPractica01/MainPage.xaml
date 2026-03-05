@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DAMPractica01.MainPage">
+
+    <VerticalStackLayout
+        Padding="30,0"
+        Spacing="10">
+        <Grid 
+            Padding="30"
+            ColumnSpacing="50">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="100"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="25"/>
+                <RowDefinition Height="25"/>
+            </Grid.RowDefinitions>
+            <Label 
+                Text="Turno" 
+                Grid.Column="0" 
+                Grid.Row="0" 
+                HorizontalTextAlignment="Center"
+            />
+            <Label 
+                Text="Victorias X" 
+                Grid.Column="1" 
+                Grid.Row="0"
+                HorizontalTextAlignment="Center"
+            />
+            <Label 
+                Text="Victorias O" 
+                Grid.Column="2" 
+                Grid.Row="0"
+                HorizontalTextAlignment="Center"
+            />
+            <Label 
+                x:Name="TurnoLabel" 
+                Text="O" 
+                Grid.Column="0" 
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+            />
+            <Label 
+                x:Name="VictoriasXLabel" 
+                x:DataType="x:Int16" 
+                Text="0" 
+                Grid.Column="1" 
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+            />
+            <Label 
+                x:Name="VictoriasOLabel" 
+                x:DataType="x:Int16" 
+                Text="0" 
+                Grid.Column="2" 
+                Grid.Row="1" 
+                HorizontalTextAlignment="Center"
+            />
+        </Grid>
+        <Grid
+            ColumnSpacing="50">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="100"/>
+            </Grid.ColumnDefinitions>
+        </Grid>
+        <HorizontalStackLayout
+            Padding="30,0"
+            Spacing="50">
+        </HorizontalStackLayout>
+        <HorizontalStackLayout
+            Padding="45,0"
+            Spacing="90">
+        </HorizontalStackLayout>
+        <Grid 
+            Padding="30"
+            ColumnSpacing="10"
+            RowSpacing="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="200"/>
+                <RowDefinition Height="200"/>
+                <RowDefinition Height="200"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="200"/>
+            </Grid.ColumnDefinitions>
+            <Button 
+                Text="Turno" 
+                Grid.Column="0" 
+                Grid.Row="0" 
+                Clicked="CasillaPulsada"
+                CommandParameter="00"
+                />
+            <Button 
+                Text="Turno" 
+                Grid.Column="1" 
+                Grid.Row="0" 
+                Clicked="CasillaPulsada"
+                CommandParameter="10"
+            />
+            <Button 
+                Text="Turno" 
+                Grid.Column="2" 
+                Grid.Row="0" 
+                Clicked="CasillaPulsada"
+                CommandParameter="20"
+            />
+        </Grid>
+    </VerticalStackLayout>
+
+
+</ContentPage>
